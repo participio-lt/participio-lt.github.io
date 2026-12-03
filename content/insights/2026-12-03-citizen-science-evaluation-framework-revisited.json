@@ -1,0 +1,24 @@
+{
+  "date": "2026-12-03",
+  "section": "news",
+  "steps": [],
+  "image": "",
+  "cover_label": {
+    "en": "Evaluation",
+    "lt": "Vertinimas"
+  },
+  "cover_text": {
+    "en": "Citizen science evaluation framework, revisited",
+    "lt": "Piliečių mokslo vertinimo modelis iš naujo"
+  },
+  "en": {
+    "title": "How projects really use the citizen science evaluation framework, eight years on",
+    "summary": "The authors of a widely cited 2018 framework for evaluating citizen science looked at 117 publications that used it. Most projects took parts of it, and some impacts are hardly ever measured.",
+    "body": "<p>Almost every participatory proposal promises to evaluate its impact, and many cite the same source: the Citizen Science Evaluation Framework, published by Barbara Kieslinger and colleagues in 2018. In a new open access article, Teresa Holocher and Barbara Kieslinger look at what happened to it. They analysed 117 publications that cite the framework and sorted them into three groups: 77 only refer to it, 23 apply it, and 17 adapt or expand it.</p><p>The framework is mostly used as a structure to think with, not as a fixed instrument, and most projects pick selected indicators. Economic and governance impacts are seldom assessed, unintended impacts even less, and long-term studies are rare. The authors also name topics the original framework did not cover, among them social inclusion, power relations and artificial intelligence, and they argue for flexible impact pathways that let each project choose indicators that fit its own goals.</p><p><strong>Practical.</strong> If your proposal cites this framework, say which dimensions and indicators you will use and why, rather than citing it as a whole. Evaluators read a cited framework as a promise.</p><p><strong>Where to read it.</strong> Holocher, T. and Kieslinger, B. (2026). <a href=\"https://doi.org/10.5334/cstp.1003\" target=\"_blank\" rel=\"noopener\">Evaluation Framework of Citizen Science Revisited</a>. <em>Citizen Science: Theory and Practice</em>, 11(1), 36. Open access, CC BY 4.0.</p>"
+  },
+  "lt": {
+    "title": "Kaip projektai iš tikrųjų naudoja piliečių mokslo vertinimo modelį: žvilgsnis po aštuonerių metų",
+    "summary": "Plačiai cituojamo 2018 m. piliečių mokslo vertinimo modelio autorės išnagrinėjo 117 jį naudojusių publikacijų. Dauguma projektų pasirinko tik dalį modelio, o kai kurie poveikiai beveik niekada nematuojami.",
+    "body": "<p>Beveik kiekviena dalyvaujamojo projekto paraiška žada įvertinti poveikį, ir daug jų cituoja tą patį šaltinį: Barbaros Kieslinger ir kolegų 2018 m. paskelbtą piliečių mokslo vertinimo modelį (Citizen Science Evaluation Framework). Naujame atvirai prieinamame straipsnyje Teresa Holocher ir Barbara Kieslinger pažiūrėjo, kas su juo nutiko. Jos išnagrinėjo 117 publikacijų, cituojančių modelį, ir suskirstė jas į tris grupes: 77 jį tik mini, 23 taiko, o 17 pritaiko ar papildo.</p><p>Modelis dažniausiai naudojamas kaip mąstymo struktūra, o ne kaip griežtas instrumentas, ir dauguma projektų pasirenka tik kai kuriuos rodiklius. Ekonominis ir valdymo poveikis vertinamas retai, nenumatytas poveikis dar rečiau, ilgalaikių tyrimų beveik nėra. Autorės įvardija ir temas, kurių pradinis modelis neapėmė, tarp jų socialinę įtrauktį, galios santykius ir dirbtinį intelektą, ir siūlo lanksčius poveikio kelius, kad kiekvienas projektas galėtų pasirinkti savo tikslams tinkamus rodiklius.</p><p><strong>Praktiškai.</strong> Jei paraiškoje cituojate šį modelį, nurodykite, kurias dimensijas ir rodiklius naudosite ir kodėl, o ne cituokite jį visą. Vertintojai cituotą modelį skaito kaip pažadą.</p><p><strong>Kur skaityti.</strong> Holocher, T. ir Kieslinger, B. (2026). <a href=\"https://doi.org/10.5334/cstp.1003\" target=\"_blank\" rel=\"noopener\">Evaluation Framework of Citizen Science Revisited</a>. <em>Citizen Science: Theory and Practice</em>, 11(1), 36. Atvira prieiga, CC BY 4.0 (anglų k.).</p>"
+  }
+}
