@@ -2,7 +2,7 @@
   "date": "2026-11-06",
   "section": "news",
   "steps": [],
-  "image": "",
+  "image": "/assets/uploads/news/living-guidelines-generative-ai-in-research-fourth-edition.jpg",
   "cover_label": {
     "en": "AI in research",
     "lt": "DI moksliniuose tyrimuose"
@@ -20,5 +20,9 @@
     "title": "Generatyvusis DI moksliniuose tyrimuose ir paraiškose: ketvirtasis Europos gairių leidimas",
     "summary": "Atnaujintos EMTE gairės dėl generatyviojo DI naudojimo moksliniuose tyrimuose dabar apima ir DI agentus bei nurodo, ką pareiškėjai ir vertintojai gali ir ko negali daryti su DI.",
     "body": "<p>2026 m. spalį paskelbtas ketvirtasis gairių dėl atsakingo generatyviojo dirbtinio intelekto naudojimo moksliniuose tyrimuose (Living Guidelines) leidimas. Gairės parengtos Europos mokslinių tyrimų erdvės forume ir skirtos tyrėjams, mokslinių tyrimų organizacijoms ir finansuotojams. Jos neprivalomos ir nepakeičia konkretaus finansuotojo, žurnalo ar institucijos taisyklių.</p><p><strong>DI agentai.</strong> Naujajame leidime aptariamas agentinis DI, t. y. sistemos, kurios su tam tikru savarankiškumu atlieka užduočių sekas. Agento naudojimas niekada neperkelia atsakomybės: tyrėjai numato kontrolinius taškus, patys patvirtina metodologinius sprendimus ir lieka atsakingi už tai, ką daro agentas, taip pat ir su jautriais duomenimis.</p><p><strong>Jei rengiate paraiškas.</strong> Tyrėjai nurodo, kokias DI priemones ir kam reikšmingai naudojo, laikydamiesi finansuotojo taisyklių paraiškoms. Finansuotojai raginami prašyti pareiškėjų nurodyti, ar rengiant paraišką reikšmingai naudotas generatyvusis DI, ir aprašyti DI vaidmenį numatomame tyrime. Neskelbtos ar konfidencialios medžiagos nereikėtų įkelti į nesaugias DI priemones.</p><p><strong>Jei vertinate paraiškas.</strong> Sprendimo dėl mokslinės kokybės ir vertės negalima perleisti DI priemonei, o vertinimo ataskaitų negalima rašyti su DI. DI galima naudoti pagalbinėms užduotims, pavyzdžiui, sąvokoms paaiškinti ar kalbai patobulinti, tik jei finansuotojas tai leidžia ir tik saugiomis priemonėmis. Paraiškų negalima pateikti viešoms DI paslaugoms, net ir ištraukomis. Finansuotojai taip pat įspėjami apie paraiškose paslėptas užuominas (hidden prompts), skirtas paveikti DI priemones.</p><p><strong>Kur rasti.</strong> <a href=\"https://research-and-innovation.ec.europa.eu/document/2b6cf7e5-36ac-41cb-aab5-0d32050143dc_en\" target=\"_blank\" rel=\"noopener\">Living guidelines on the responsible use of generative AI in research</a> Europos Komisijos mokslinių tyrimų ir inovacijų svetainėje (PDF).</p>"
+  },
+  "image_source": {
+    "name": "European Commission",
+    "url": "https://research-and-innovation.ec.europa.eu/document/2b6cf7e5-36ac-41cb-aab5-0d32050143dc_en"
   }
 }

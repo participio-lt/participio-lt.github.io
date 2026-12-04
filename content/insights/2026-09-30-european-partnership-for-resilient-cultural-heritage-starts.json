@@ -2,7 +2,7 @@
   "date": "2026-09-30",
   "section": "news",
   "steps": [],
-  "image": "",
+  "image": "/assets/uploads/news/european-partnership-for-resilient-cultural-heritage-starts.jpg",
   "cover_label": {
     "en": "Heritage research funding",
     "lt": "Paveldo tyrimų finansavimas"
@@ -24,5 +24,9 @@
     "title": "Pradeda veikti Europos atsparaus kultūros paveldo partnerystė: laukiama bendrų tyrimų kvietimų",
     "summary": "Dešimties metų partnerystė kultūros paveldo ir klimato kaitos srityje 2026 m. rugsėjo 29 d. Marselyje surengė pradžios renginį. Ji skelbs tarptautinius bendrus kvietimus mokslinių tyrimų projektams.",
     "body": "<p>Europos atsparaus kultūros paveldo partnerystė (European Partnership for Resilient Cultural Heritage) 2026 m. rugsėjo 29 d. Marselyje surengė pradžios renginį. Jį organizavo partnerystės koordinatorius Fondation des Sciences du Patrimoine kartu su Europos ir Viduržemio jūros civilizacijų muziejumi Mucem.</p><p>Partnerystė yra dešimties metų iniciatyva, skirta struktūruoti ir koordinuoti tyrimus kultūros paveldo ir klimato kaitos sandūroje. Organizatorių teigimu, 90 partnerių iš 30 Europos ir kitų šalių skelbs tarptautinius bendrus kvietimus mokslinių tyrimų projektams, kuriuos lydės gebėjimų stiprinimas, poveikio stebėsena ir tinklaveika. Bendras biudžetas siekia 215 mln. eurų, iš jų 65 mln. eurų skiria Europos Sąjunga.</p><p><strong>Kodėl tai svarbu.</strong> Tyrėjams ir organizacijoms, dirbančioms su bendruomenėmis paveldo srityje, šie bendri kvietimai bus finansavimo kelias šalia programos „Europos horizontas“ 2 veiksmų grupės. Kvietimų datos pranešime nenurodytos.</p><p>Daugiau: <a href=\"https://www.heritageresearch-hub.eu/european-partnership-for-resilient-cultural-heritage/\" target=\"_blank\" rel=\"noopener\">partnerystės puslapis „Heritage Research Hub“ svetainėje</a>. Šaltinis: <a href=\"https://www.heritageresearch-hub.eu/event/european-partnership-for-resilient-cultural-heritage-to-have-its-kick-off-event-in-september-2026/\" target=\"_blank\" rel=\"noopener\">„Heritage Research Hub“ pranešimas</a>.</p>"
+  },
+  "image_source": {
+    "name": "Heritage Research Hub",
+    "url": "https://www.heritageresearch-hub.eu/european-partnership-for-resilient-cultural-heritage/"
   }
 }
