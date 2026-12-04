@@ -2,7 +2,7 @@
   "date": "2026-11-04",
   "section": "news",
   "steps": [],
-  "image": "",
+  "image": "/assets/uploads/news/net4society-ssh-opportunities-in-horizon-europe-2026-2027.jpg",
   "cover_label": {
     "en": "Funding for SSH researchers",
     "lt": "Finansavimas SHM tyrėjams"
@@ -20,5 +20,9 @@
     "title": "Kur „Europos horizonte“ 2026-2027 m. reikia socialinių ir humanitarinių mokslų: Net4Society leidinys",
     "summary": "Naujausias Net4Society leidinys apžvelgia 2026-2027 m. „Europos horizonto“ temas, kuriose ieškoma socialinių ir humanitarinių mokslų kompetencijų, visoje programoje.",
     "body": "<p>Net4Society paskelbė naujausią leidinio „Socialinių ir humanitarinių mokslų (SHM) tyrėjų galimybės programoje „Europos horizontas““ versiją, skirtą 2026-2027 m. darbo programai. Leidinys naudingas tyrėjams, politikos formuotojams ir visiems, ieškantiems temų, kuriose sudėtingoms problemoms spręsti reikia SHM kompetencijų.</p><p>Leidinyje surinktos temos, kurias Europos Komisija visoje programoje „Europos horizontas“, ne tik 2 klasteryje, pažymėjo kaip svarbias SHM. Pridėta ir keletas nepažymėtų temų, kurioms SHM tyrėjų indėlis vis tiek gali būti reikalingas. Prie kiekvienos temos pateikta nuoroda į kvietimą Finansavimo ir konkursų portale.</p><p>Leidinys padeda rasti, nuo ko pradėti, tačiau neatstoja visos darbo programos ir kvietimo teksto, įskaitant veiklos tipą ir tinkamumo sąlygas.</p><p><strong>Kur rasti.</strong> <a href=\"https://horizoneuropencpportal.eu/store/ssh-opportunities-document-2026-2027\" target=\"_blank\" rel=\"noopener\">SSH Opportunities Document 2026-2027</a> „Europos horizonto“ NKC portale, PDF arba internetinė versija.</p>"
+  },
+  "image_source": {
+    "name": "Net4Society, Horizon Europe NCP Portal",
+    "url": "https://horizoneuropencpportal.eu/store/ssh-opportunities-document-2026-2027"
   }
 }

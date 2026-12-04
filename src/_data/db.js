@@ -19,6 +19,14 @@ export default function () {
     // Posts live in one of three sections; each section has its own list page and address.
     .map((x) => ({ ...x, section: x.section || "cases", route: { cases: "insights", opinions: "opinions", news: "news" }[x.section || "cases"] }));
 
+  // Rule: no news post is published without a real picture. Take it from the page the post links to
+  // (its og:image or main picture) and fill in the picture credit. The build stops if a published news
+  // post has no picture or its file is missing.
+  const noPicture = insights.filter((x) => x.section === "news" && !x.draft && (!x.image || !fs.existsSync(x.image.replace(/^\//, ""))));
+  if (noPicture.length) {
+    throw new Error(`News posts without a picture: ${noPicture.map((x) => x.slug).join(", ")}. Add a picture and its credit in Pages CMS.`);
+  }
+
   // One page per post per language. English pages exist only where an English title is filled in.
   const insightPages = insights.flatMap((item) =>
     langs.filter((lang) => item[lang] && item[lang].title).map((lang) => ({ lang, item }))

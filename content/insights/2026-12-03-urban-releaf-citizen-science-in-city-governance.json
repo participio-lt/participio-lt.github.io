@@ -2,7 +2,7 @@
   "date": "2026-12-03",
   "section": "news",
   "steps": [],
-  "image": "",
+  "image": "/assets/uploads/news/urban-releaf-citizen-science-in-city-governance.jpg",
   "cover_label": {
     "en": "Citizen science in cities",
     "lt": "Piliečių mokslas miestuose"
@@ -20,5 +20,9 @@
     "title": "Kaip piliečių mokslą paversti miesto valdymo dalimi: du nauji „Urban ReLeaf“ leidiniai",
     "summary": "ES finansuotas projektas „Urban ReLeaf“ paskelbė gaires ir praktinę knygelę miestams, norintiems gyventojų surinktus duomenis naudoti politikoje. Abu leidiniai atvirai prieinami.",
     "body": "<p>Daug piliečių mokslo projektų su miestais baigiasi kartu su finansavimu: duomenys buvo naudingi, bet savivaldybėje po projekto už juos niekas neatsako. „Urban ReLeaf“, ES finansuotas projektas, ketverius metus su šešiais Europos bandomaisiais miestais dirbęs su gyventojų renkamais duomenimis žalesniems ir įtraukesniems miestams, paskelbė du leidinius apie tai, kaip šį darbą tęsti.</p><p><em>Įgyvendinimo gairės (Adoption Roadmap): piliečių mokslas miesto politikoje ir planavime</em> skirtos padėti miestams ir jų partneriams įtraukti piliečių mokslą į miesto politiką, įtvirtinti jį ir plėsti. Jos parašytos savivaldybių darbuotojams, regionų sprendimų priėmėjams, valdžios institucijoms ir miestų tinklams, kartu pateikiama trumpa santrauka. <em>Bendro valdymo modelio praktinė knygelė (Co-Governance Model: Practitioner Booklet)</em> apibendrina projekto prisitaikančio bendro valdymo modelį: septynis valdymo ramsčius ir penkių etapų įgyvendinimą. Joje kalbama apie gyventojų surinktus duomenis, Žemės stebėjimą, bendrą valdymą ir pasitikėjimą piliečių surinktais duomenimis. Autoriai pabrėžia, kad tai gairės, kurias reikia pritaikyti, o ne griežtas metodas.</p><p><strong>Praktiškai.</strong> Abu leidiniai nemokami, licencija CC BY-SA 4.0. Pravers, jei rengiate dalyvaujamąjį darbo paketą su miesto partneriu ir turite parodyti, kas po projekto nutiks su duomenimis ir procesu.</p><p><strong>Kur skaityti.</strong> <a href=\"https://doi.org/10.5281/zenodo.24278197\" target=\"_blank\" rel=\"noopener\">„Urban ReLeaf Adoption Roadmap“</a> ir <a href=\"https://doi.org/10.5281/zenodo.24741694\" target=\"_blank\" rel=\"noopener\">„Urban ReLeaf Co-Governance Model: Practitioner Booklet“</a> „Zenodo“ saugykloje (anglų k.).</p>"
+  },
+  "image_source": {
+    "name": "Urban ReLeaf, Adoption Roadmap (cover)",
+    "url": "https://zenodo.org/records/24278197"
   }
 }

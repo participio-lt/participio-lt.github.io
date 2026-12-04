@@ -32,7 +32,7 @@ content:
         type: select
         options: { multiple: true, values: [fund, plan, recruit, run, sense, act] }
       - { name: pinned, label: Rodyti sąrašo viršuje / Keep at the top of the list, type: boolean }
-      - { name: image, label: Paveikslėlis / Picture, type: image }
+      - { name: image, label: "Paveikslėlis / Picture (required for News: take it from the page the post links to)", type: image }
       - name: image_source
         label: Paveikslėlio šaltinis (jei ne mūsų) / Picture credit (if not ours)
         type: object
