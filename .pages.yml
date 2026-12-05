@@ -156,30 +156,6 @@ content:
               - { name: text, label: Ką gaunate / What you get, type: text }
           - { name: lt, label: Lietuviškai, type: object, fields: *service }
 
-  - name: team
-    label: Ekspertai / Experts
-    type: file
-    path: content/team.json
-    format: json
-    fields:
-      - name: items
-        label: Ekspertai / Experts
-        type: object
-        list: true
-        fields:
-          - { name: name, label: Vardas ir pavardė / Name, type: string }
-          - { name: image, label: Nuotrauka / Photo, type: image }
-          - name: en
-            label: English
-            type: object
-            fields:
-              - { name: tags, label: Areas of expertise, type: string, list: true }
-          - name: lt
-            label: Lietuviškai
-            type: object
-            fields:
-              - { name: tags, label: Kompetencijos, type: string, list: true }
-
   - name: stats
     label: Skaičiai / Figures
     type: file

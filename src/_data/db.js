@@ -37,9 +37,12 @@ export default function () {
   );
 
   // While Lithuanian is switched off, its old addresses send visitors to the English page.
+  // Old addresses of posts that were taken off the site send visitors to the Our work list on the About page.
+  const removed = ["/our-work/a-call-from-the-past-audio-guide-tested-with-neighbours/"].map((from) => ({ from, to: "/about/#work" }));
   const redirects = langs.includes("lt")
-    ? []
+    ? removed
     : [
+        ...removed,
         ...Object.values(routes).map((r) => ({ from: r.lt, to: r.en === "/our-work/" ? "/about/#work" : r.en })),
         ...insights.filter((x) => x.lt && x.lt.title).map((x) => ({ from: `${routes[x.route].lt}${x.slug}/`, to: `${routes[x.route].en}${x.slug}/` })),
       ];
