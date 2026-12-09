@@ -8,11 +8,11 @@
   "facts": [
     {
       "en": {
-        "label": "Legal form",
+        "label": "Status",
         "value": "Non-governmental organisation (NGO), non-profit"
       },
       "lt": {
-        "label": "Teisinė forma",
+        "label": "Statusas",
         "value": "Nevyriausybinė organizacija (NVO), ne pelno siekianti"
       },
       "footer": true
