@@ -30,21 +30,21 @@
     {
       "lt": {
         "label": "Įkurta",
-        "value": "[GAP: metai]"
+        "value": "2026"
       },
       "en": {
         "label": "Founded",
-        "value": "[GAP: year]"
+        "value": "2026"
       }
     },
     {
       "lt": {
         "label": "Įmonės kodas",
-        "value": "[GAP: įmonės kodas]"
+        "value": "307610190"
       },
       "en": {
         "label": "Company code",
-        "value": "[GAP: company code]"
+        "value": "307610190"
       },
       "footer": true
     }
