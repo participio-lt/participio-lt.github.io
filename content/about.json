@@ -3,7 +3,7 @@
     "text": "[GAP: kodėl įkurtas Participio ir kam jis skirtas, 2-3 sakiniai]\n\n[GAP: su kuo ir kam Participio dirba, 1-2 sakiniai]"
   },
   "en": {
-    "text": "[GAP: why Participio was founded and what it is for, 2-3 sentences]\n\n[GAP: who Participio works with or for, 1-2 sentences]"
+    "text": "Participio exists to make citizen engagement in research real work. Many Horizon Europe projects promise it, then leave it to one paragraph or a token work package. We plan it, budget it, run it and evaluate it.\n\nWe work with research consortia and their coordinators, as a project partner or as an adviser while the proposal is being written."
   },
   "facts": [
     {
@@ -25,16 +25,6 @@
       "lt": {
         "label": "Kontaktai",
         "value": "info@participio.lt"
-      }
-    },
-    {
-      "lt": {
-        "label": "Įkurta",
-        "value": "2026"
-      },
-      "en": {
-        "label": "Founded",
-        "value": "2026"
       }
     },
     {

@@ -13,6 +13,9 @@ permalink: "{{ routes.about[lang] }}"
     <div class="container">
       <h1 class="page-title">{{ t.partner_h1 }}</h1>
       <p class="block-lede">{{ t.partner_lede }}</p>
+      {%- for para in db.about[lang].text | filledParas %}
+      <p>{{ para }}</p>
+      {%- endfor %}
       <p><a class="cta-button dark" href="mailto:info@participio.lt">info@participio.lt</a></p>
     </div>
   </section>
