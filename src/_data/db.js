@@ -39,6 +39,8 @@ export default function () {
   // While Lithuanian is switched off, its old addresses send visitors to the English page.
   // Old addresses of posts that were taken off the site send visitors to the Our work list on the About page.
   const removed = ["/our-work/a-call-from-the-past-audio-guide-tested-with-neighbours/"].map((from) => ({ from, to: "/about/#work" }));
+  // Older editions of the funding calls post send visitors to the newest one.
+  removed.push({ from: "/news/funding-calls-to-look-for-october-2026/", to: "/news/funding-calls-to-look-for-december-2026/" });
   const redirects = langs.includes("lt")
     ? removed
     : [

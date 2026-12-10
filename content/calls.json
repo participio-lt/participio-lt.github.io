@@ -1,54 +1,27 @@
 {
-  "updated": "2026-10-08",
+  "updated": "2026-12-10",
   "items": [
     {
-      "deadline": "2026-10-16",
+      "deadline": "2027-01-20",
       "when": null,
-      "name": "EU Code Week Grants, Round 2",
-      "what": "Small grassroots coding and digital skills activities run during EU Code Week.",
-      "funder": "Foundation",
-      "amount": "EUR 9,918",
-      "url": "https://codeweek.eu/blog/eu-code-week-grants-2026/"
-    },
-    {
-      "deadline": "2026-11-05",
-      "when": null,
-      "name": "New ways of risk awareness and disaster...",
-      "what": "Research on new ways of building public risk awareness and community disaster preparedness.",
-      "funder": "Horizon",
-      "amount": "EUR 6,000,000, 2 grants at EUR 3,000,000",
-      "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL3-2026-01-DRS-01"
-    },
-    {
-      "deadline": "2026-11-10",
-      "when": null,
-      "name": "Culture Helps Solidarity, Collaboration...",
-      "what": "Cultural partnerships supporting displaced Ukrainians, refugees and veterans, with a Ukrainian-led organisation involved.",
-      "funder": "Foundation",
-      "amount": "EUR 20,000 for two partners, EUR 30,000...",
-      "url": "https://culturalfoundation.eu/communities/open-calls/"
-    },
-    {
-      "deadline": "2026-12-01",
-      "when": null,
-      "name": "Inhabitants' experiences of neighbourhoods...",
-      "what": "Research into how inhabitants experience their neighbourhoods, and how that supports health and wellbeing.",
-      "funder": "Horizon",
-      "amount": "EUR 5,000,000",
-      "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-NEB-2026-01-PARTICIPATION-03"
-    },
-    {
-      "deadline": "2026-12-01",
-      "when": null,
-      "name": "New European Bauhaus 2026, other topics",
-      "what": "New European Bauhaus projects on neighbourhood spatial design, homelessness, reuse of vacant space or thermal comfort.",
-      "funder": "Horizon",
-      "amount": null,
-      "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-search"
+      "name": "Creative Europe NEWS: Media Literacy",
+      "what": "Cross-border media literacy projects in non-educational settings, aimed at disinformation and information integrity.",
+      "funder": "Creative Europe",
+      "amount": "EUR 3,500,000 total",
+      "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/CREA-CROSS-2027-MEDIALITERACY"
     },
     {
       "deadline": "2027-01-27",
-      "when": "opens 18 Nov",
+      "when": null,
+      "name": "ECHOES COLOURS: pilots on colour-sensitive collections",
+      "what": "External pilots on colour analysis and restoration in cultural heritage collections.",
+      "funder": "ECHOES",
+      "amount": "EUR 60,000 per project",
+      "url": "https://www.echoes-eccch.eu/colours-open-call-funding-for-pilots-in-colour-sensitive-heritage-collections/"
+    },
+    {
+      "deadline": "2027-01-27",
+      "when": null,
       "name": "Nordic Council of Ministers Prosperous Future...",
       "what": "Nordic-Baltic civil society cooperation on a green, democratic and resilient region under Vision 2030.",
       "funder": "Nordic",
@@ -65,8 +38,17 @@
       "url": "https://olf.lt/verta-2etapas/kvietimas-dvisalio-bendradarbiavimo-projektu-finansavimui/"
     },
     {
+      "deadline": "2027-02-08",
+      "when": "opens 11 Jan",
+      "name": "Nordic Culture Point Short-term Network Funding",
+      "what": "Short-term cultural networks with partners in at least three Nordic or Baltic countries.",
+      "funder": "Nordic",
+      "amount": "Up to EUR 20,000, max 70% of budget",
+      "url": "https://www.nkk.org/en/short-term-network-funding/"
+    },
+    {
       "deadline": "2027-02-24",
-      "when": "opens 21 Oct",
+      "when": null,
       "name": "CERV European Remembrance, democratic...",
       "what": "Remembrance projects on democratic transitions and the rebuilding of democratic institutions in Europe.",
       "funder": "CERV",
@@ -74,8 +56,17 @@
       "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/CERV-2026-CITIZENS-REM-TRANSITION"
     },
     {
+      "deadline": "2027-03-04",
+      "when": "opens 4 Feb",
+      "name": "Nordic Culture Point Culture and Art Programme",
+      "what": "Cultural and artistic projects across at least three countries, two of them Nordic.",
+      "funder": "Nordic",
+      "amount": "EUR 7,000 with no co-funding, up to EUR 100,000 with co-funding",
+      "url": "https://www.nkk.org/en/culture-and-art-programme/"
+    },
+    {
       "deadline": "2027-03-11",
-      "when": "opens 8 Dec",
+      "when": null,
       "name": "Pillar III: Science comes to town 2029",
       "what": "A city-based year of science engagement programming hosting EUCYS 2029.",
       "funder": "Horizon",
@@ -84,12 +75,21 @@
     },
     {
       "deadline": "2027-03-11",
-      "when": "opens 8 Dec",
+      "when": null,
       "name": "Pillar III: public engagement in R&I and...",
       "what": "Projects that promote public engagement in research and innovation and raise scientific literacy.",
       "funder": "Horizon",
       "amount": "EUR 1,000,000",
       "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-WIDERA-2027-05-ERA-04"
+    },
+    {
+      "deadline": "2027-03-17",
+      "when": "opens 17 Jan",
+      "name": "CERV Networks of Towns",
+      "what": "Networks of towns and municipalities working together on shared themes, with citizens taking part.",
+      "funder": "CERV",
+      "amount": "EUR 13,000,000 total",
+      "url": "https://commission.europa.eu/document/download/102aee1a-71f8-4253-a023-92afe71ad031_en?filename=CERV+calls+2027+V1-for+publication.pdf"
     },
     {
       "deadline": "2027-04-08",
@@ -119,6 +119,15 @@
       "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-search"
     },
     {
+      "deadline": "2027-09-22",
+      "when": "opens 29 Apr",
+      "name": "CERV Rights of the child and child participation",
+      "what": "Projects on the rights of the child, including children's participation in decisions that affect them.",
+      "funder": "CERV",
+      "amount": "EUR 21,000,000 total",
+      "url": "https://commission.europa.eu/document/download/102aee1a-71f8-4253-a023-92afe71ad031_en?filename=CERV+calls+2027+V1-for+publication.pdf"
+    },
+    {
       "deadline": "2027-09-23",
       "when": "opens 13 May",
       "name": "Horizon CL2 2027 heritage, education and...",
@@ -138,15 +147,6 @@
     },
     {
       "deadline": null,
-      "when": "publishes dec 2026",
-      "name": "ARXIVE: Building digital narratives",
-      "what": "Building digital narratives from cultural heritage collections.",
-      "funder": "ECHOES",
-      "amount": "EUR 20,000",
-      "url": "https://www.echoes-eccch.eu/project-grants/"
-    },
-    {
-      "deadline": null,
       "when": "publishes q1 2027",
       "name": "Creative Europe European Cooperation Projects",
       "what": "Transnational cultural cooperation projects at small, medium or large scale, across all sectors except audiovisual.",
@@ -156,12 +156,12 @@
     },
     {
       "deadline": null,
-      "when": "publishes q4 2026",
-      "name": "Creative Europe NEWS Media Literacy",
-      "what": "Cross-border media literacy projects in non-educational settings, aimed at disinformation and information integrity.",
-      "funder": "Creative Europe",
-      "amount": "EUR 3,500,000",
-      "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/programmes/crea"
+      "when": "publishes feb 2027",
+      "name": "ECHOES INFINITY: Data-driven business models...",
+      "what": "Data-driven business models and innovation for cultural heritage.",
+      "funder": "ECHOES",
+      "amount": "EUR 30,000",
+      "url": "https://www.echoes-eccch.eu/project-grants/"
     },
     {
       "deadline": null,
@@ -171,24 +171,6 @@
       "funder": "ECHOES",
       "amount": "EUR 60,000",
       "url": "https://www.echoes-eccch.eu/cascading-grants/"
-    },
-    {
-      "deadline": null,
-      "when": "publishes dec 2026",
-      "name": "ECHOES sister-project grants, programme...",
-      "what": "Eight separate small grants from ECHOES partner projects, each on a different cultural heritage theme.",
-      "funder": "ECHOES",
-      "amount": null,
-      "url": "https://www.echoes-eccch.eu/project-grants/"
-    },
-    {
-      "deadline": null,
-      "when": "publishes feb 2027",
-      "name": "INFINITY: Data-driven business models and...",
-      "what": "Data-driven business models and innovation for cultural heritage.",
-      "funder": "ECHOES",
-      "amount": "EUR 30,000",
-      "url": "https://www.echoes-eccch.eu/project-grants/"
     },
     {
       "deadline": null,
@@ -207,24 +189,6 @@
       "funder": "Nordic",
       "amount": "EUR 7,000 to 25,000",
       "url": "https://www.norden.org/"
-    },
-    {
-      "deadline": null,
-      "when": "publishes nov 2026",
-      "name": "Nordic Culture Point Culture and Art Programme",
-      "what": "Cultural and artistic projects across at least three countries, two of them Nordic.",
-      "funder": "Nordic",
-      "amount": "EUR 7,000 with no co-funding",
-      "url": "https://www.nkk.org/en/culture-and-art-programme/"
-    },
-    {
-      "deadline": null,
-      "when": "publishes nov 2026",
-      "name": "Nordic Culture Point Short-term Network...",
-      "what": "Short-term cultural networks across at least three Nordic or Baltic countries.",
-      "funder": "Nordic",
-      "amount": "EUR 20,000, max 70% of budget",
-      "url": "https://www.nkk.org/en/short-term-network-funding/"
     },
     {
       "deadline": null,
