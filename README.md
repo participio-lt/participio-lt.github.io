@@ -31,7 +31,7 @@ Other things in the menu:
 
 Rules we keep on this site: no invented facts or numbers, events by others are always marked as such, and a picture that is not ours always has a credit.
 
-No news post goes out without a real picture. Take it from the page the post links to (its og:image, or the main picture on the page, not a logo), save it as JPEG at most 1500 px wide and under 1 MB in `assets/uploads/news/`, and credit the source. If the source has no usable picture, use a document cover or make a Participio card. The build stops if a published news post has no picture.
+No news post goes out without a real picture. Take it from the page the post links to (its og:image, or the main picture on the page, not a logo), save it as JPEG at most 1500 px wide and under 1 MB in `assets/uploads/news/`, and credit the source. If the source has no usable picture, use a document cover or a related openly licensed photo (Wikimedia Commons, Unsplash) with the author and licence in the credit. Real photos only: no generated cards. To fetch pictures from the web into the repo, run the "Fetch images" workflow (Actions tab) with lines "URL|assets/uploads/news/name.jpg". The build stops if a published news post has no picture.
 
 ## How it works
 

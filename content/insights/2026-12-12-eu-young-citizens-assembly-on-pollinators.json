@@ -2,10 +2,15 @@
   "date": "2026-12-12",
   "section": "news",
   "steps": [],
-  "image": "/assets/uploads/news/eu-young-citizens-assembly-on-pollinators.jpg",
+  "image": "/assets/uploads/news/eu-young-citizens-assembly-on-pollinators-photo.jpg",
   "en": {
     "title": "EU Young Citizens' Assembly on Pollinators: 100 young people's recommendations to the Commission",
     "summary": "100 randomly selected people aged 18-29 from all 27 EU countries worked for six months on how to protect pollinators. Their recommendations link deliberation with citizen science.",
     "body": "<p>In September the European Commission published the final recommendations of the EU Young Citizens' Assembly on Pollinators. The assembly brought together 100 randomly selected young people aged 18-29 from all 27 Member States, who worked for six months on what the EU should do about the decline of bees, butterflies and other pollinators.</p><p>Their recommendations cover three areas for action: reducing pesticide use, transforming agriculture and land use, and protecting habitats. As enabling conditions they named funding, awareness-raising, monitoring, and effective implementation and enforcement.</p><p><strong>Why it matters.</strong> It is one of the few EU deliberative processes aimed only at young people, and it sits on a topic where thousands of Europeans already collect data as citizen scientists by counting pollinators. Monitoring is where the two can support each other: citizens' data help ground decisions, and deliberation helps decide what to do with the data. Our sister site <a href=\"https://www.pilieciumokslas.lt/en/news/jaunimo-pilieciu-asambleja-del-biciu-ir-kitu-apdulkinanciu-vabzdziu/\" target=\"_blank\" rel=\"noopener\">pilieciumokslas.lt</a> covers the citizen science side.</p><p><strong>Where to read it.</strong> <a href=\"https://ec.europa.eu/newsroom/env/redirection/item/953734\" target=\"_blank\" rel=\"noopener\">European Commission announcement</a> and the <a href=\"https://op.europa.eu/en/publication-detail/-/publication/925f434c-63ab-11f1-9b18-01aa75ed71a1/language-en\" target=\"_blank\" rel=\"noopener\">recommendations report</a>.</p>"
-  }
+  },
+  "image_source": {
+    "name": "© European Union",
+    "url": "https://ec.europa.eu/newsroom/env/redirection/item/953734"
+  },
+  "image_fit": "contain"
 }
